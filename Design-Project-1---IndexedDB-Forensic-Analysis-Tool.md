@@ -10,7 +10,7 @@ In this project, I am going to develop a web based tool that can access, extract
 * Design and create a MySQL database based on the observations of the information in the IndexedDB files
 * Populate the database
 * Sort and present the information in HTML pages
-> **Successful HTML pages will show information from the operations performed on the websites**  
+> **Successful HTML pages will show information about the operations performed on the websites**  
   
 ## Project Plan
   
