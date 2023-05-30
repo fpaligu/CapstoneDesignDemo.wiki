@@ -1,0 +1,19 @@
+## Deliverable and Objectives  
+  
+In this project, I am going to develop a web based tool that can access, extract, parse, and analyze the artifacts of IndexedDB storage obtained from Firefox browser. The important steps and deliverables are:  
+  
+* Delete and reinstall Firefox browser to clear all previous IndexedDB artifacts
+* Execute a list of operations on major web sites such as Instagram, Google, Twitter
+* Identify which location the artifacts are saved in
+* Extract all the raw information with a PHP page and display it in a HTML screen
+* Clean special characters and divide/parse the word information obtained from the file into arrays
+* Design and create a MySQL database based on the observations of the information in the IndexedDB files
+* Populate the database
+* Sort and present the information in HTML pages
+> Successful pages will show information from the operations performed on the websites  
+  
+## Project Plan
+  
+Milestone and Deliverables  
+  
+Documentation  
