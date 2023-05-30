@@ -4,11 +4,13 @@ This is a sample Wiki for capstone design students and will be completed as a ca
 
 ## Capstone Topic Ideas
 
+During this phase, you are going to pick two topic ideas and do the following work on them:  
+  
 Topic ideas are going to have three sections:  
 
 * Problem Definition
 * Project Definition (how you will address the problem)
-* Scope and Contributions  
+* Scope 
   
 Here is an example  
   
@@ -16,7 +18,7 @@ Here is an example
   
 **Project Definition:** In the scope of this project the efficacy of emerging client-side technology, namely IndexedDB, will be scrutinized for forensic value, practices of extraction, processing, presentation, and verification. A digital investigation tool will be developed to extract data, process it, and present in a web platform for the forensic investigators.  
   
-**Scope and Contributions:** 
+**Scope:** 
 * The files, where IndexedDB data is stored, will be identified.
 * The identified files will be parsed, and meaningful information will be extracted with PHP file and string operations.
 * Extracted data will be saved to a MySQL database.
@@ -26,5 +28,12 @@ Here is an example
 1)  
 2)  
 3)  
-
-
+  
+**IndexedDB Project Decomposition**  
+  
+## Design Projects
+  
+Pick the project topic you are most excited about for your first deep dive. If it looks promising, you can continue with it for your first Project or discard it and pursue your secondary idea. Be flexible and don't lock into your idea just yet.  
+  
+**IndexedDB Project**  
+  
