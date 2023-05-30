@@ -29,6 +29,8 @@ Here is an example
 2)  
 3)  
   
+**Decomposition:**  
+  
 [IndexedDB Project Decomposition](https://github.com/fpaligu/CapstoneDesignDemo/wiki/IndexedDB-Project-Decomposition)  
   
 ## Design Projects
