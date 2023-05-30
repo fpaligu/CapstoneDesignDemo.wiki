@@ -15,5 +15,9 @@ In this project, I am going to develop a web based tool that can access, extract
 ## Project Plan
   
 Milestone and Deliverables  
+  [Milestones and Deliverables](https://github.com/fpaligu/CapstoneDesignDemo/milestones?direction=asc&sort=due_date&state=open)  
   
 Documentation  
+  Operations to be performed on Firefox browser
+  Functions and technologies used in the extraction of the data
+  ...
