@@ -12,7 +12,9 @@ Topic ideas are going to have three sections:
   
 Here is an example  
 **Problem Definition:** The dependency on electronic services is increasing at a rapid rate in every aspect of our daily lives. Every day, a substantial amount of data is left in both desktop and web-based applications [1]. As the size and the sophistication of stored data increases, so does the complexity of the technology that handles it. Consequently, forensic investigators are facing challenges in constantly adapting to emerging technologies. One of these emerging technologies is IndexedDB storage of web browsers. There is not adequate tool support or guidance on the investigation of IndexedDB for digital investigations, which is making the process weak and faulty [2,3].  
-**Project Definition:** In the scope of this project the efficacy of emerging client-side technology, namely IndexedDB, will be scrutinized for forensic value, practices of extraction, processing, presentation, and verification. A digital investigation tool will be developed to extract data, process it, and present in a web platform for the forensic investigators.
+  
+**Project Definition:** In the scope of this project the efficacy of emerging client-side technology, namely IndexedDB, will be scrutinized for forensic value, practices of extraction, processing, presentation, and verification. A digital investigation tool will be developed to extract data, process it, and present in a web platform for the forensic investigators.  
+  
 **Scope and Contributions:** 
 * The files, where IndexedDB data is stored, will be identified.
 * The identified files will be parsed, and meaningful information will be extracted with PHP file and string operations.
