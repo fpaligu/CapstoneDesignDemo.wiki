@@ -22,7 +22,7 @@ Here is an example
 * Extracted data will be saved to a MySQL database.
 * SQL Queries will be used to query data and show reports to the investigators in HTML pages.
     
-**References:** 
+**References:**  
 1)  
 2)  
 3)  
