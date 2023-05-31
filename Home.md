@@ -37,5 +37,5 @@ Here is an example
   
 Pick the project topic you are most excited about for your first deep dive. If it looks promising, you can continue with it for your first Project or discard it and pursue your secondary idea. Be flexible and don't lock into your idea just yet.  
   
-[IndexedDB Forensic Analysis Tool](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Design-Project-1---IndexedDB-Forensic-Analysis-Tool)  
-  
+[1 - IndexedDB Forensic Analysis Tool](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Design-Project-1---IndexedDB-Forensic-Analysis-Tool)  
+**2 - My Second Project **  
