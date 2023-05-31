@@ -6,8 +6,9 @@
 * Data will be cleaned and reset in IndexedDB storage.
 * New data will be populated in IndexedDB storage.
 * The files, where IndexedDB data is stored, will be identified.
-* The identified files will be parsed, and meaningful information will be extracted with PHP's file and string operations.
-* Extracted data will be saved to a MySQL database.
+* The identified files will be parsed, and meaningful information will be extracted with PHP's file and string functions.
+* A MySQL traditional transactional database will be designed based on the structure of the artifacts.
+* Extracted data will be saved to the MySQL database.
 * SQL Queries will be used to query data and show reports to the investigators in HTML pages.
     
 **References:**  
