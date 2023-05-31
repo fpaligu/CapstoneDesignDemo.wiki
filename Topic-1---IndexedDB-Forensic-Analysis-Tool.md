@@ -9,9 +9,9 @@
 * SQL Queries will be used to query data and show reports to the investigators in HTML pages.
     
 **References:**  
-1)  
-2)  
-3)  
+1) Paligu, F. and Varol, C., 2022. Browser Forensic Investigations of Instagram Utilizing IndexedDB Persistent Storage. Future Internet, 14(6), p.188.  
+2) Paligu, F. and Varol, C., 2022. Microsoft Teams desktop application forensic investigations utilizing IndexedDB storage. Journal of Forensic Sciences, 67(4), pp.1513-1533.  
+3) Paligu, F. and Varol, C., 2020. Browser forensic investigations of whatsapp web utilizing indexeddb persistent storage. Future Internet, 12(11), p.184.  
   
 **Decomposition:**  
   
