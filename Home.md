@@ -4,10 +4,8 @@ This is a sample Wiki for capstone design students and will be completed as a ca
 
 ## Capstone Topic Ideas
 
-During this phase, you are going to pick two topic ideas and do the following work on them:  
+During this phase, you are going to pick two topic ideas and define the following sections on them:  
   
-Topic ideas are going to have three sections:  
-
 * Problem Definition
 * Project Definition (how you will address the problem)
 * Scope 
