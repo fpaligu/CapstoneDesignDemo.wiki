@@ -18,11 +18,11 @@ In this project, I am going to develop a web based tool that can access, extract
   
 **Documentation:**  
 [1 - Operations to be performed on Firefox Browser](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Operations-to-be-performed-on-Firefox-Browser)
-
   
-
+[2 - IndexedDB File Raw Data Analysis](https://github.com/fpaligu/CapstoneDesignDemo/wiki/IndexedDB-File-Raw-Data-Analysis)  
+  
 [3 - Database Design for Storing Extracted and Cleaned Data](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Database-Design-for-Storing-Extracted-and-Cleaned-Data)  
   
-  **3 - Functions and technologies to be used in the extraction of the data**
+  **4 - Functions and techniques to be used in the extraction of the data**
     
-  **4 - ...**  
+  **5 - ...**  
