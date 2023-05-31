@@ -18,6 +18,8 @@ Milestone and Deliverables
   [Milestones and Deliverables](https://github.com/fpaligu/CapstoneDesignDemo/milestones?direction=asc&sort=due_date&state=open)  
   
 Documentation  
-  **Operations to be performed on Firefox browser**  
-  **Functions and technologies used in the extraction of the data**  
+[Operations to be performed on Firefox Browser](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Operations-to-be-performed-on-Firefox-Browser)
+  
+  **Functions and technologies to be used in the extraction of the data**
+    
   ...
