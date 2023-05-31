@@ -1,4 +1,4 @@
-After the Firefox browser artifacts are reset, new artifacts need to be created. We will populate the IndexedDB storage with operations on the following websites.  
+After the Firefox browser artifacts are reset, new artifacts need to be created. We will populate the IndexedDB storage with user operations on the following websites.  
 * Instagram
 * Twitter
 * Google
