@@ -3,6 +3,8 @@
 **Project Definition:** In the scope of this project, the efficacy of emerging client-side technology, namely IndexedDB, will be scrutinized for forensic value, practices of extraction, processing, presentation, and verification. Due to time limitations, the project will be limited to Firefox browser. A set of use cases will be designed as the treatment to populate artifacts in the IndexedDB storage. These use cases will be determined based on the expected user interactions with popular websites. Subsequently, a digital investigation tool will be developed to extract data, process it, and present in a web platform for the forensic investigators. A time frame analysis will be performed by processing, isolating, and sorting collected information based on the time indicated in their record fields. Composition times, event starting times, and time stamps that are obtained from their corresponding records will be added to a MySQL database and sorted with SQL queries based on their time related fields.
   
 **Scope:** 
+* Data will be cleaned and reset in IndexedDB storage.
+* New data will be populated in IndexedDB storage.
 * The files, where IndexedDB data is stored, will be identified.
 * The identified files will be parsed, and meaningful information will be extracted with PHP file and string operations.
 * Extracted data will be saved to a MySQL database.
