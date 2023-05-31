@@ -12,7 +12,8 @@ During this phase, you are going to pick two topic ideas and define the followin
   
 Here is an example  
   [Topic 1 - IndexedDB Forensic Analysis Tool](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Topic-1---IndexedDB-Forensic-Analysis-Tool)
-
+  
+**Topic 2 - My Second Topic (Two topics are mandatory)**  
   
 ## Design Projects
   
