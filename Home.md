@@ -31,7 +31,7 @@ Here is an example
   
 **Decomposition:**  
   
-[IndexedDB Project Decomposition](https://github.com/fpaligu/CapstoneDesignDemo/wiki/IndexedDB-Project-Decomposition)  
+[IndexedDB Project Topic Decomposition](https://github.com/fpaligu/CapstoneDesignDemo/wiki/IndexedDB-Project-Decomposition)  
   
 ## Design Projects
   
