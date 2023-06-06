@@ -22,4 +22,4 @@ Pick the project topic you are most excited about for your first deep dive. If i
   
 [1 - Design Project 1 - IndexedDB Forensic Analysis Tool](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Design-Project-1---IndexedDB-Forensic-Analysis-Tool)  
   
-**2 - Design Project 2**  
+[2 - Design Project 2 - IndexedDB Forensic Analysis Tool](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Design-Project-2)  
