@@ -8,7 +8,7 @@ In this design project, I am going to prepare Firefox browser by cleaning old da
   
 ## Project Plan
   
-  [Milestones and Deliverables](https://github.com/fpaligu/CapstoneDesignDemo/milestones?direction=asc&sort=due_date&state=open)  
+  [Milestones and Deliverables of IndexedDB Forensic Analysis Tool](https://github.com/fpaligu/CapstoneDesignDemo/milestones?direction=asc&sort=due_date&state=open)  
   
 **Documentation:**  
 [1 - Operations to be performed on Firefox Browser](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Operations-to-be-performed-on-Firefox-Browser)
