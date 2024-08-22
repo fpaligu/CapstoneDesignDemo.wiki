@@ -32,6 +32,7 @@ This section will describe what you will do and how you will do it. If your work
 * How will the network set up be?  
 * How will you generate the data  
 * What algorithms, statistical methods will be used for analysis?  
+
 Here is a more formal academic methodology:  
 [Topic 1 - Methodology](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Literature-Review)  
 
