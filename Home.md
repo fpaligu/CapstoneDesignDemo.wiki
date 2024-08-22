@@ -28,13 +28,14 @@ The example here is quite academical and goes over the research articles that co
 
 ## Methodology
   
-This section will describe what you will do and how you will do it. If your work is not research, you can describe your detailed steps. For instance, for a project that will set an analysis tool, you can explain the following.  
-* How will the network set up be?  
+This section will describe what you will do and how you will do it. You can describe your detailed steps. For instance, for a project that will set an analysis tool, you can explain the following.  
+* How will be the network set up?  
 * How will you generate the data?  
+* What tools will you use? and why?  
 * What algorithms, statistical methods will be used for analysis?  
 
-Here is a more formal academic methodology:  
-[Topic 1 - Methodology](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Literature-Review)  
+Here is a more formal academic methodology that describes the methodology of creating data artifacts and comparing them. Your work does not need to be following a formal experimental model. However, focus on the detailed step-by-step explanation of what will be done.  
+[Topic 1 - Methodology](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Methodology)  
 
   
 ## Design Projects
