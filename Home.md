@@ -1,6 +1,6 @@
 # Furkan's CCC-410 Capstone Wiki
 
-This is a sample Wiki for capstone design students and will be completed as a capstone design proposal and implementation final paper. For more information on how to set your wiki pages, also see [Adam's Example Wiki](https://github.com/agoldstein333/AGCapstoneDemo) .  
+This is a sample Wiki for capstone design students and will be completed as a capstone design proposal and implementation final paper.   
 
 ## Capstone Topic Ideas
 
