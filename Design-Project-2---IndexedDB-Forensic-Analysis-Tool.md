@@ -1,6 +1,4 @@
-## Deliverable and Objectives  
-  
-In this project, I am going to develop a web based tool that can access, extract, parse, and analyze the artifacts of IndexedDB storage obtained from Firefox browser. The important steps and deliverables are:  
+This week, I have developed a web based tool that can access, extract, parse, and analyze the artifacts of IndexedDB storage obtained from Firefox browser. The important steps and deliverables are:  
   
 * Extract all the raw information with a PHP page and display it in a HTML screen
 * Clean special characters and divide/parse the word information obtained from the file into arrays
@@ -8,10 +6,6 @@ In this project, I am going to develop a web based tool that can access, extract
 * Populate the database
 * Sort and present the information in HTML pages
 > **Successful HTML pages will show information about the operations performed on the websites**  
-  
-## Project Plan
-  
-  [Milestones and Deliverables of IndexedDB Forensic Analysis Tool](https://github.com/fpaligu/CapstoneDesignDemo/milestones?direction=asc&sort=due_date&state=open)  
   
 **Documentation:**  
 [1 - IndexedDB File Raw Data Analysis](https://github.com/fpaligu/CapstoneDesignDemo/wiki/IndexedDB-File-Raw-Data-Analysis)  
