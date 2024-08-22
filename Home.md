@@ -30,7 +30,7 @@ The example here is quite academical and goes over the research articles that co
   
 This section will describe what you will do and how you will do it. If your work is not research, you can describe your detailed steps. For instance, for a project that will set an analysis tool, you can explain the following.  
 * How will the network set up be?  
-* How will you generate the data  
+* How will you generate the data?  
 * What algorithms, statistical methods will be used for analysis?  
 
 Here is a more formal academic methodology:  
