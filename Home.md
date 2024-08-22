@@ -38,10 +38,10 @@ Here is a more formal academic methodology that describes the methodology of cre
 [Topic 1 - Methodology](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Methodology)  
 
   
-## Design Projects
+## Progress Reports
   
 Pick the project topic you are most excited about for your first deep dive. If it looks promising, you can continue with it for your first project or discard it and pursue your secondary idea. Be flexible and don't lock into your idea just yet.  
   
-[1 - Design Project 1 - IndexedDB Forensic Analysis Tool](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Design-Project-1---IndexedDB-Forensic-Analysis-Tool)  
+[1 - Progress Report 1 - IndexedDB Forensic Analysis Tool](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Progress-Report%E2%80%901---IndexedDB-Forensic-Analysis-Tool)  
   
-[2 - Design Project 2 - IndexedDB Forensic Analysis Tool](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Design-Project-2---IndexedDB-Forensic-Analysis-Tool)  
+[2 - Progress Report 2 - IndexedDB Forensic Analysis Tool](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Design-Project-2---IndexedDB-Forensic-Analysis-Tool)  
