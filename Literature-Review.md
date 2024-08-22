@@ -15,6 +15,7 @@ As discussed in the limited cases, the existing implementations of web investiga
   
 As the IndexedDB technology has not been yet implemented to its fullest for most of the popular websites, the application and implementation details that the existing studies discussed are limited. Furthermore, no tool that specifically targets the artifacts of the technology is publicly available yet. Although the widely used forensic tools such as FTK, Encase, Autopsy can read the random bits of the IndexedDB SQLite files, they do not provide a specific protocol to decode the contents in IndexedDB files. The same argument can be made for SQLite tools as well. Therefore, it is necessary to employ further updated forensic analysis functionalities that can help comprehensively extract latent information from the latest web storage technology.  
   
+##  References
 
 1. Kimak S, Ellman J. The role of HTML5 IndexedDB, the past, present and future. In: 2015 10th International Conference for Internet Technology and Secured Transactions (ICITST). IEEE; 2015:379-383. doi:10.1109/ICITST.2015.7412126  
 2. W3C (World Wide Web Consortium). https://www.w3.org (accessed January 12, 2021).  
