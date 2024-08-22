@@ -16,6 +16,15 @@ Here is an example
   
 **Topic 2 - My Second Topic (Two topics are mandatory)**  
   
+
+## Literature Review
+  
+Pick the project topic you are most excited about for your first deep dive. If it looks promising, you can continue with it for your first project or discard it and pursue your secondary idea. Be flexible and don't lock into your idea just yet.  
+Start investigating what is done before you. You don't have to invent the wheel again if there is an already existing easy solution to your problem statement.  
+The example here is quite academical and goes over the research articles that covered my problem statements. You can also find solutions on web pages and share a link to them. Your work does not have to be very academical, but you need to do this section to understand if your work is needed.  
+
+  
+
 ## Design Projects
   
 Pick the project topic you are most excited about for your first deep dive. If it looks promising, you can continue with it for your first project or discard it and pursue your secondary idea. Be flexible and don't lock into your idea just yet.  
