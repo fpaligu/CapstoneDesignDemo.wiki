@@ -22,40 +22,40 @@ The artifacts inherently found in Mozilla Firefox and Google Chrome browsers wer
 
 **Treatment**  
 A set of activities were designed according to the observation of common user behavior in Instagram. These activities constitute the treatment of the research. The observations were made over the stored data of activity from five Instagram accounts of volunteers. Three of the volunteers were students in the computer science department whereas two were faculty again in the computer science department of a university in Stafford, Texas. The listed activities constitute over ninety-eight percent of all activities of the volunteers in the subsequent nine days of the collection.  
-Instant private messaging
-Sending messages with video and pictures contents
-Displaying messages with video and pictures received from other users
-Adding stories
-Displaying stories
-Visiting profiles
-Displaying recently added posts of followed connections on the home page
-Commenting on posts of followed connections
-Liking posts of followed connections
-Discovering new accounts through the explore page
-Searching an account with its name
-Adding a post with graphic content to personal account.
-Proceeding from the observation-based user activities, the treatment procedure of the experiment was established with the following steps:
-Account2 was logged in from Phone1
-A random picture of a carpet was added to Account2 with Phone1. Including the description “Forensic Researcher 2 – Post 1”
-A random picture of a ceiling was added to Account2 as a story.
-A message with the content: “Message1 -Account2 to Account1” was sent from Account2 to Account1 from messages page through Phone1
-Account2 was logged out from Phone1
-Account3 was logged in from Phone1
-Post1 of Account2 was liked with Account3 on Phone1
-Post1 of Account2 was commented on with the following content: “Account3 comment for Account2 - Post1” by Account3 on Phone1
-Account3 was logged out of Phone1
-Account1 was logged in from Browser1 in PC1
-Account1 home page was displayed while scrolling down to display the posts and comments made by Account2 and Account3 on Browser1
-Story1 of Account2 was displayed on the home page
-An emoji reaction was added to Story1 of Account2
-The messages page was accessed and the message from Account2 was displayed with Account1 on Browser1
-A message with the content “Message2 – Account1 to Account2 with emoji content: ☹⛔㊙” was sent as a reply to Message1
-Account1 home page was accessed and a recent story from Account4 was displayed through Account1 on Browser1
-The explore page was accessed through Account1 on Browser1
-The words “Forensics Researcher 2” were entered on the search-box of Account1 on Browser1
-The profile page of Account2 was accessed through Account1 on Browser1 
-The procedure followed with Account1 on Browser1 was repeated on Browser2
-The procedure, where Account1, Account2, and Account3 were set as public accounts, was repeated with Account3 as a private account
+* Instant private messaging
+* Sending messages with video and pictures contents
+* Displaying messages with video and pictures received from other users
+* Adding stories
+* Displaying stories
+* Visiting profiles
+* Displaying recently added posts of followed connections on the home page
+* Commenting on posts of followed connections
+* Liking posts of followed connections
+* Discovering new accounts through the explore page
+* Searching an account with its name
+* Adding a post with graphic content to personal account.
+* Proceeding from the observation-based user activities, the treatment procedure of the experiment was established with the following steps:
+* Account2 was logged in from Phone1
+* A random picture of a carpet was added to Account2 with Phone1. Including the description “Forensic Researcher 2 – Post 1”
+* A random picture of a ceiling was added to Account2 as a story.
+* A message with the content: “Message1 -Account2 to Account1” was sent from Account2 to Account1 from messages page through Phone1
+* Account2 was logged out from Phone1
+* Account3 was logged in from Phone1
+* Post1 of Account2 was liked with Account3 on Phone1
+* Post1 of Account2 was commented on with the following content: “Account3 comment for Account2 - Post1” by Account3 on Phone1
+* Account3 was logged out of Phone1
+* Account1 was logged in from Browser1 in PC1
+* Account1 home page was displayed while scrolling down to display the posts and comments made by Account2 and Account3 on Browser1
+* Story1 of Account2 was displayed on the home page
+* An emoji reaction was added to Story1 of Account2
+* The messages page was accessed and the message from Account2 was displayed with Account1 on Browser1
+* A message with the content “Message2 – Account1 to Account2 with emoji content: ☹⛔㊙” was sent as a reply to Message1
+* Account1 home page was accessed and a recent story from Account4 was displayed through Account1 on Browser1
+* The explore page was accessed through Account1 on Browser1
+* The words “Forensics Researcher 2” were entered on the search-box of Account1 on Browser1
+* The profile page of Account2 was accessed through Account1 on Browser1 
+* The procedure followed with Account1 on Browser1 was repeated on Browser2
+* The procedure, where Account1, Account2, and Account3 were set as public accounts, was repeated with Account3 as a private account
   
 **Post-hoc Test**
 In accordance with the procedures of Pretest–Posttest Quasi Experiments, an independent test was conducted without the treatment following the experiment's environmental set-up. Consequently, the artifacts created in PC1 for IndexedDB were tested after the treatment was applied. The comparison of the results from before and after the treatment allowed the authors to isolate artifacts that can be tied exclusively to the treatment. Therefore, the results section presents the observation of the artifacts created with the treatment and only with the treatment in the IndexedDB storage of PC1.  
