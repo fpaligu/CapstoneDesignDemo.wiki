@@ -6,10 +6,10 @@ This is a sample Wiki for capstone design students and will be completed as a ca
 
 During this phase, you are going to pick two topic ideas and define the following sections on them:  
   
-* Problem Definition
-* Project Definition (how you will address the problem)
+* Problem Statement
+* Proposed Solution (how you will address the problem)
 * Scope
-* Topic Decomposition  
+* References  
   
 Here is an example  
   [Topic 1 - IndexedDB Forensic Analysis Tool](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Topic-1---IndexedDB-Forensic-Analysis-Tool)
@@ -26,6 +26,16 @@ The example here is quite academical and goes over the research articles that co
 
   
 
+## Methodology
+  
+This section will describe what you will do and how you will do it. If your work is not research, you can describe your detailed steps. For instance, for a project that will set an analysis tool, you can explain the following.  
+* How will the network set up be?  
+* How will you generate the data  
+* What algorithms, statistical methods will be used for analysis?  
+Here is a more formal academic methodology:  
+[Topic 1 - Methodology](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Literature-Review)  
+
+  
 ## Design Projects
   
 Pick the project topic you are most excited about for your first deep dive. If it looks promising, you can continue with it for your first project or discard it and pursue your secondary idea. Be flexible and don't lock into your idea just yet.  
