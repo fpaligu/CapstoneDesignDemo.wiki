@@ -44,4 +44,4 @@ Pick the project topic you are most excited about for your first deep dive. If i
   
 [1 - Progress Report 1 - IndexedDB Forensic Analysis Tool](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Progress-Report%E2%80%901---IndexedDB-Forensic-Analysis-Tool)  
   
-[2 - Progress Report 2 - IndexedDB Forensic Analysis Tool](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Design-Project-2---IndexedDB-Forensic-Analysis-Tool)  
+[2 - Progress Report 2 - IndexedDB Forensic Analysis Tool](https://github.com/fpaligu/CapstoneDesignDemo/wiki/Progress-Report-2---IndexedDB-Forensic-Analysis-Tool)  
