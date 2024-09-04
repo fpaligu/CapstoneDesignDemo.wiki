@@ -34,7 +34,8 @@ A set of activities were designed according to the observation of common user be
 * Discovering new accounts through the explore page
 * Searching an account with its name
 * Adding a post with graphic content to personal account.
-* Proceeding from the observation-based user activities, the treatment procedure of the experiment was established with the following steps:
+  
+Proceeding from the observation-based user activities, the treatment procedure of the experiment was established with the following steps:
 * Account2 was logged in from Phone1
 * A random picture of a carpet was added to Account2 with Phone1. Including the description “Forensic Researcher 2 – Post 1”
 * A random picture of a ceiling was added to Account2 as a story.
