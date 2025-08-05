@@ -1,7 +1,7 @@
 
 ##  Draft of Methods and Experiments 
   
-A Single Case Pretest–Posttest Quasi Experiment was carried out to determine the artifacts for Instagram website.  
+A Single Case Pretest–Posttest Quasi Experiment will be carried out to determine the artifacts for Instagram website.  
 The following sections will be a skeleton to the methodology and filled during progress reports.  
   
 **Experimental Environment**  
